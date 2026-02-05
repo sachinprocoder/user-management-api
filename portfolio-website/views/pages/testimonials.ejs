@@ -1,0 +1,11 @@
+<% layout('layout', { title: 'Testimonials' }) %>
+
+<section>
+  <h2>Testimonials</h2>
+  <% testimonials.forEach(t => { %>
+    <div class="testimonial">
+      <p>"<%= t.feedback %>"</p>
+      <p><strong>- <%= t.name %>, <%= t.role %></strong></p>
+    </div>
+  <% }) %>
+</section>

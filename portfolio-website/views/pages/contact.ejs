@@ -1,0 +1,9 @@
+<% layout('layout', { title: 'Contact' }) %>
+
+<section>
+  <h2>Contact Me</h2>
+  <p>Email: <a href="mailto:<%= contact.email %>"><%= contact.email %></a></p>
+  <p>Phone: <%= contact.phone %></p>
+  <p>LinkedIn: <a href="<%= contact.linkedin %>" target="_blank">LinkedIn</a></p>
+  <p>GitHub: <a href="<%= contact.github %>" target="_blank">GitHub</a></p>
+</section>
